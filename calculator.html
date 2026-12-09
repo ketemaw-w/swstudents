@@ -14,6 +14,7 @@
     <br><br>
 
     <button onclick="add()">Add (+)</button>
+    <button onclick="subtract()">Subtract (-)</button>
 
     <h3>Result: <span id="res">0</span></h3>
 
@@ -24,6 +25,11 @@
 
             document.getElementById("res").innerText = a + b;
         }
+        function subtract() {
+        let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        document.getElementById("res").innerText = a - b;
+      }
     </script>
 
 </body>
